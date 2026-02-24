@@ -1,0 +1,86 @@
+{
+  "nodes": [
+    {
+      "type": "group",
+      "id": "0005000500050001",
+      "x": -340,
+      "y": -200,
+      "width": 620,
+      "height": 520,
+      "label": "Cannoli"
+    },
+    {
+      "type": "text",
+      "text": "{{NOTE}}",
+      "id": "0005000500050002",
+      "x": -320,
+      "y": -180,
+      "width": 250,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "Your question here",
+      "id": "0005000500050003",
+      "x": 50,
+      "y": -180,
+      "width": 210,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "Given the following note:\n{{context}}\n\nAnswer this question:\n{{question}}",
+      "id": "0005000500050004",
+      "x": -160,
+      "y": -80,
+      "width": 300,
+      "height": 120
+    },
+    {
+      "type": "text",
+      "text": "",
+      "id": "0005000500050005",
+      "x": -160,
+      "y": 80,
+      "width": 300,
+      "height": 180,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "This component answers questions about the active note.\n\nTo use:\n1. Navigate to any note\n2. Replace \"Your question here\" in the right purple node with your question\n3. Run this cannoli\n\nThe answer will appear in the purple output node.",
+      "id": "0005000500050006",
+      "x": 320,
+      "y": -60,
+      "width": 380,
+      "height": 220
+    }
+  ],
+  "edges": [
+    {
+      "id": "0005000500050007",
+      "fromNode": "0005000500050002",
+      "fromSide": "bottom",
+      "toNode": "0005000500050004",
+      "toSide": "top",
+      "label": "context"
+    },
+    {
+      "id": "0005000500050008",
+      "fromNode": "0005000500050003",
+      "fromSide": "bottom",
+      "toNode": "0005000500050004",
+      "toSide": "top",
+      "label": "question"
+    },
+    {
+      "id": "0005000500050009",
+      "fromNode": "0005000500050004",
+      "fromSide": "bottom",
+      "toNode": "0005000500050005",
+      "toSide": "top"
+    }
+  ]
+}

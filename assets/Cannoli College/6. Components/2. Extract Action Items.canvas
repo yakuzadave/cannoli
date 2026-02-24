@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "type": "group",
+      "id": "0002000200020001",
+      "x": -200,
+      "y": -200,
+      "width": 460,
+      "height": 480,
+      "label": "Cannoli"
+    },
+    {
+      "type": "text",
+      "text": "{{NOTE}}",
+      "id": "0002000200020002",
+      "x": -180,
+      "y": -180,
+      "width": 250,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "Extract all action items, tasks, and to-dos from the following note. Format them as a markdown task list:\n{{note}}",
+      "id": "0002000200020003",
+      "x": -180,
+      "y": -80,
+      "width": 250,
+      "height": 110
+    },
+    {
+      "type": "text",
+      "text": "",
+      "id": "0002000200020004",
+      "x": -180,
+      "y": 70,
+      "width": 250,
+      "height": 160,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "This component extracts action items from the active note and formats them as a markdown checklist.\n\nTo use:\n1. Navigate to any note with tasks or to-dos\n2. Run this cannoli\n\nThe extracted tasks will appear in the purple output node.",
+      "id": "0002000200020005",
+      "x": 300,
+      "y": -60,
+      "width": 360,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "0002000200020006",
+      "fromNode": "0002000200020002",
+      "fromSide": "bottom",
+      "toNode": "0002000200020003",
+      "toSide": "top",
+      "label": "note"
+    },
+    {
+      "id": "0002000200020007",
+      "fromNode": "0002000200020003",
+      "fromSide": "bottom",
+      "toNode": "0002000200020004",
+      "toSide": "top"
+    }
+  ]
+}

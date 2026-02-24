@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "type": "group",
+      "id": "0003000300030001",
+      "x": -200,
+      "y": -200,
+      "width": 460,
+      "height": 400,
+      "label": "Cannoli"
+    },
+    {
+      "type": "text",
+      "text": "{{SELECTION}}",
+      "id": "0003000300030002",
+      "x": -180,
+      "y": -180,
+      "width": 250,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "Rewrite and improve the following text. Make it clearer, more concise, and more engaging:\n{{text}}",
+      "id": "0003000300030003",
+      "x": -180,
+      "y": -80,
+      "width": 250,
+      "height": 100
+    },
+    {
+      "type": "text",
+      "text": "{{SELECTION}}",
+      "id": "0003000300030004",
+      "x": -180,
+      "y": 60,
+      "width": 250,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "This component rewrites selected text in place.\n\nTo use:\n1. Select any text in a note or canvas\n2. Run this cannoli\n\nThe improved version will replace your selection.",
+      "id": "0003000300030005",
+      "x": 300,
+      "y": -60,
+      "width": 360,
+      "height": 160
+    }
+  ],
+  "edges": [
+    {
+      "id": "0003000300030006",
+      "fromNode": "0003000300030002",
+      "fromSide": "bottom",
+      "toNode": "0003000300030003",
+      "toSide": "top",
+      "label": "text"
+    },
+    {
+      "id": "0003000300030007",
+      "fromNode": "0003000300030003",
+      "fromSide": "bottom",
+      "toNode": "0003000300030004",
+      "toSide": "top"
+    }
+  ]
+}

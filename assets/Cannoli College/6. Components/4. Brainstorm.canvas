@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "type": "group",
+      "id": "0004000400040001",
+      "x": -200,
+      "y": -200,
+      "width": 460,
+      "height": 480,
+      "label": "Cannoli"
+    },
+    {
+      "type": "text",
+      "text": "Your topic here",
+      "id": "0004000400040002",
+      "x": -180,
+      "y": -180,
+      "width": 250,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "Generate 10 creative and diverse ideas for the following topic:\n{{topic}}",
+      "id": "0004000400040003",
+      "x": -180,
+      "y": -80,
+      "width": 250,
+      "height": 80
+    },
+    {
+      "type": "text",
+      "text": "",
+      "id": "0004000400040004",
+      "x": -180,
+      "y": 40,
+      "width": 250,
+      "height": 180,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "This component generates creative ideas for any topic.\n\nTo use:\n1. Replace \"Your topic here\" in the purple node with your topic\n2. Run this cannoli\n\nThe generated ideas will appear in the purple output node.",
+      "id": "0004000400040005",
+      "x": 300,
+      "y": -60,
+      "width": 360,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "0004000400040006",
+      "fromNode": "0004000400040002",
+      "fromSide": "bottom",
+      "toNode": "0004000400040003",
+      "toSide": "top",
+      "label": "topic"
+    },
+    {
+      "id": "0004000400040007",
+      "fromNode": "0004000400040003",
+      "fromSide": "bottom",
+      "toNode": "0004000400040004",
+      "toSide": "top"
+    }
+  ]
+}
