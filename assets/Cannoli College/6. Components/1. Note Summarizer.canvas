@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "type": "group",
+      "id": "0001000100010001",
+      "x": -200,
+      "y": -200,
+      "width": 460,
+      "height": 480,
+      "label": "Cannoli"
+    },
+    {
+      "type": "text",
+      "text": "{{NOTE}}",
+      "id": "0001000100010002",
+      "x": -180,
+      "y": -180,
+      "width": 250,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "Summarize the following note in 3-5 bullet points, highlighting the most important information:\n{{note}}",
+      "id": "0001000100010003",
+      "x": -180,
+      "y": -80,
+      "width": 250,
+      "height": 110
+    },
+    {
+      "type": "text",
+      "text": "",
+      "id": "0001000100010004",
+      "x": -180,
+      "y": 70,
+      "width": 250,
+      "height": 160,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "This component summarizes the active note.\n\nTo use:\n1. Navigate to any note\n2. Run this cannoli\n\nThe summary will appear in the purple output node.",
+      "id": "0001000100010005",
+      "x": 300,
+      "y": -60,
+      "width": 360,
+      "height": 180
+    }
+  ],
+  "edges": [
+    {
+      "id": "0001000100010006",
+      "fromNode": "0001000100010002",
+      "fromSide": "bottom",
+      "toNode": "0001000100010003",
+      "toSide": "top",
+      "label": "note"
+    },
+    {
+      "id": "0001000100010007",
+      "fromNode": "0001000100010003",
+      "fromSide": "bottom",
+      "toNode": "0001000100010004",
+      "toSide": "top"
+    }
+  ]
+}

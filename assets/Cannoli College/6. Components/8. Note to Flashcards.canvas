@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "type": "group",
+      "id": "0008000800080001",
+      "x": -220,
+      "y": -200,
+      "width": 540,
+      "height": 460,
+      "label": "Cannoli"
+    },
+    {
+      "type": "text",
+      "text": "{{NOTE}}",
+      "id": "0008000800080002",
+      "x": -200,
+      "y": -180,
+      "width": 250,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "Create 5 flashcard question-and-answer pairs based on the key concepts in this note:\n{{note}}\n\nFormat each flashcard as:\nQ: [question]\nA: [answer]\n\nMake the questions specific and testable.",
+      "id": "0008000800080003",
+      "x": -200,
+      "y": -90,
+      "width": 500,
+      "height": 130
+    },
+    {
+      "type": "text",
+      "text": "",
+      "id": "0008000800080004",
+      "x": -200,
+      "y": 80,
+      "width": 500,
+      "height": 160,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "This component generates 5 flashcard Q&A pairs from the active note, useful for studying.\n\nTo use:\n1. Navigate to any note\n2. Run this cannoli\n\nThe flashcards will appear in the purple output node in Q: / A: format.",
+      "id": "0008000800080005",
+      "x": 360,
+      "y": -100,
+      "width": 360,
+      "height": 200
+    }
+  ],
+  "edges": [
+    {
+      "id": "0008000800080101",
+      "fromNode": "0008000800080002",
+      "fromSide": "bottom",
+      "toNode": "0008000800080003",
+      "toSide": "top",
+      "label": "note"
+    },
+    {
+      "id": "0008000800080102",
+      "fromNode": "0008000800080003",
+      "fromSide": "bottom",
+      "toNode": "0008000800080004",
+      "toSide": "top"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "nodes": [
+    {
+      "type": "group",
+      "id": "0007000700070001",
+      "x": -220,
+      "y": -200,
+      "width": 700,
+      "height": 460,
+      "label": "Cannoli"
+    },
+    {
+      "type": "text",
+      "text": "{{NOTE}}",
+      "id": "0007000700070002",
+      "x": -200,
+      "y": -180,
+      "width": 250,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "Spanish",
+      "id": "0007000700070003",
+      "x": 80,
+      "y": -180,
+      "width": 180,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "Translate the following text to {{language}}. Preserve the original formatting and structure:\n{{content}}",
+      "id": "0007000700070004",
+      "x": -200,
+      "y": -90,
+      "width": 460,
+      "height": 80
+    },
+    {
+      "type": "text",
+      "text": "",
+      "id": "0007000700070005",
+      "x": -200,
+      "y": 30,
+      "width": 460,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "This component translates the active note into any language.\n\nTo use:\n1. Navigate to any note\n2. Change \"Spanish\" in the top-right purple node to your target language (e.g. French, German, Japanese)\n3. Run this cannoli\n\nThe translation will appear in the large output node.",
+      "id": "0007000700070006",
+      "x": 530,
+      "y": -120,
+      "width": 380,
+      "height": 220
+    }
+  ],
+  "edges": [
+    {
+      "id": "0007000700070101",
+      "fromNode": "0007000700070002",
+      "fromSide": "bottom",
+      "toNode": "0007000700070004",
+      "toSide": "top",
+      "label": "content"
+    },
+    {
+      "id": "0007000700070102",
+      "fromNode": "0007000700070003",
+      "fromSide": "bottom",
+      "toNode": "0007000700070004",
+      "toSide": "top",
+      "label": "language"
+    },
+    {
+      "id": "0007000700070103",
+      "fromNode": "0007000700070004",
+      "fromSide": "bottom",
+      "toNode": "0007000700070005",
+      "toSide": "top"
+    }
+  ]
+}
