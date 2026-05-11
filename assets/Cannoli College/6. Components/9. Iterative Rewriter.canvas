@@ -1,0 +1,101 @@
+{
+  "nodes": [
+    {
+      "type": "group",
+      "id": "0009000900090001",
+      "x": -380,
+      "y": -320,
+      "width": 820,
+      "height": 760,
+      "label": "Cannoli"
+    },
+    {
+      "type": "group",
+      "id": "0009000900090002",
+      "x": -360,
+      "y": -160,
+      "width": 680,
+      "height": 380,
+      "label": "3"
+    },
+    {
+      "type": "text",
+      "text": "Enter your draft text here",
+      "id": "0009000900090003",
+      "x": -360,
+      "y": -300,
+      "width": 260,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "Critique this text for clarity, conciseness, and engagement. Be specific about what to improve:\n{{draft}}",
+      "id": "0009000900090004",
+      "x": -340,
+      "y": -140,
+      "width": 300,
+      "height": 100
+    },
+    {
+      "type": "text",
+      "text": "Rewrite the text based on your critique. Respond with only the improved version, nothing else.",
+      "id": "0009000900090005",
+      "x": -340,
+      "y": 0,
+      "width": 300,
+      "height": 80
+    },
+    {
+      "type": "text",
+      "text": "",
+      "id": "0009000900090006",
+      "x": -360,
+      "y": 260,
+      "width": 660,
+      "height": 140,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "This component uses a loop group to iteratively improve a piece of text through 3 rounds of critique and rewriting.\n\nHow it works:\n- The loop group runs 3 times\n- Each iteration: the text is critiqued, then rewritten\n- The rewrite feeds back as {{draft}} for the next loop\n- Only the final rewrite is written to the output node\n\nTo use:\n1. Replace \"Enter your draft text here\" with your text\n2. Run this cannoli\n\nThe final improved version appears in the output node.",
+      "id": "0009000900090007",
+      "x": 480,
+      "y": -200,
+      "width": 400,
+      "height": 360
+    }
+  ],
+  "edges": [
+    {
+      "id": "0009000900090101",
+      "fromNode": "0009000900090003",
+      "fromSide": "bottom",
+      "toNode": "0009000900090004",
+      "toSide": "top",
+      "label": "draft"
+    },
+    {
+      "id": "0009000900090102",
+      "fromNode": "0009000900090004",
+      "fromSide": "bottom",
+      "toNode": "0009000900090005",
+      "toSide": "top"
+    },
+    {
+      "id": "0009000900090103",
+      "fromNode": "0009000900090005",
+      "fromSide": "right",
+      "toNode": "0009000900090002",
+      "toSide": "right",
+      "label": "draft"
+    },
+    {
+      "id": "0009000900090104",
+      "fromNode": "0009000900090005",
+      "fromSide": "bottom",
+      "toNode": "0009000900090006",
+      "toSide": "top"
+    }
+  ]
+}

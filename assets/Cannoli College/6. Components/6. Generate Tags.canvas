@@ -1,0 +1,108 @@
+{
+  "nodes": [
+    {
+      "type": "group",
+      "id": "0006000600060001",
+      "x": -220,
+      "y": -200,
+      "width": 660,
+      "height": 420,
+      "label": "Cannoli"
+    },
+    {
+      "type": "text",
+      "text": "{{NOTE}}",
+      "id": "0006000600060002",
+      "x": -200,
+      "y": -180,
+      "width": 250,
+      "height": 60,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "Analyze the following note and generate structured metadata:\n{{note}}",
+      "id": "0006000600060003",
+      "x": -200,
+      "y": -90,
+      "width": 440,
+      "height": 80
+    },
+    {
+      "type": "text",
+      "text": "",
+      "id": "0006000600060004",
+      "x": -200,
+      "y": 30,
+      "width": 130,
+      "height": 150,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "",
+      "id": "0006000600060005",
+      "x": -50,
+      "y": 30,
+      "width": 160,
+      "height": 150,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "",
+      "id": "0006000600060006",
+      "x": 130,
+      "y": 30,
+      "width": 290,
+      "height": 150,
+      "color": "6"
+    },
+    {
+      "type": "text",
+      "text": "This component uses field arrows to extract structured metadata from the active note.\n\nThe purple field arrows instruct the LLM to fill in specific fields:\n- title: a short title for the note\n- tags: comma-separated topic tags\n- summary: a 2-3 sentence summary\n\nTo use:\n1. Navigate to any note\n2. Run this cannoli\n\nResults appear in the three output nodes.",
+      "id": "0006000600060007",
+      "x": 480,
+      "y": -120,
+      "width": 380,
+      "height": 260
+    }
+  ],
+  "edges": [
+    {
+      "id": "0006000600060101",
+      "fromNode": "0006000600060002",
+      "fromSide": "bottom",
+      "toNode": "0006000600060003",
+      "toSide": "top",
+      "label": "note"
+    },
+    {
+      "id": "0006000600060102",
+      "fromNode": "0006000600060003",
+      "fromSide": "bottom",
+      "toNode": "0006000600060004",
+      "toSide": "top",
+      "color": "6",
+      "label": "title"
+    },
+    {
+      "id": "0006000600060103",
+      "fromNode": "0006000600060003",
+      "fromSide": "bottom",
+      "toNode": "0006000600060005",
+      "toSide": "top",
+      "color": "6",
+      "label": "tags"
+    },
+    {
+      "id": "0006000600060104",
+      "fromNode": "0006000600060003",
+      "fromSide": "bottom",
+      "toNode": "0006000600060006",
+      "toSide": "top",
+      "color": "6",
+      "label": "summary"
+    }
+  ]
+}
